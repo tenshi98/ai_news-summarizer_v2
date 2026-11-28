@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resumidor de noticias en tiempo real asistido por IA local (DeepSeek).">
+    <title>AI News Summarizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <h1>AI News Summarizer</h1>
+        <p class="subtitle">Obtén y resume la última noticia de una categoría.</p>
+
+        <form id="news-form">
+            <div class="field">
+                <label for="category">Categoría</label>
+                <select id="category" name="category">
+                    <option value="technology" selected>technology</option>
+                    <option value="business">business</option>
+                    <option value="health">health</option>
+                    <option value="sports">sports</option>
+                    <option value="entertainment">entertainment</option>
+                    <option value="science">science</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="country">País (código de dos letras)</label>
+                <input type="text" id="country" name="country" value="us" maxlength="2" placeholder="us">
+            </div>
+            <button type="submit" id="submit-button">Resumir noticia</button>
+        </form>
+
+        <h2>Resultado</h2>
+        <pre id="output">El resumen aparecerá aquí...</pre>
+    </main>
+
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
